@@ -16,8 +16,8 @@
   <a href="https://github.com/OnanaRobotics-MMAgent">
     <img src="https://img.shields.io/badge/Org-OnanaRobotics--MMAgent-7c3aed?style=flat-square&logo=github&logoColor=white" alt="OnanaRobotics-MMAgent" />
   </a>
-  <a href="mailto:noah@noah0932.top">
-    <img src="https://img.shields.io/badge/Email-noah%40noah0932.top-dc2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:dongnoah@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-dongnoah%40hotmail.com-dc2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Noah0932?tab=followers">
     <img src="https://img.shields.io/github/followers/Noah0932?style=flat-square&color=17dd62&label=Followers&labelColor=21262d" alt="GitHub Followers" />
